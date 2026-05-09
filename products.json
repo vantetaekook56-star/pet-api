@@ -12,18 +12,6 @@
     "image": "accesoriosperro.jpg"
   },
   {
-    "id": 2,
-    "name": "Antipulgas adulto",
-    "species": "dog",
-    "category": "health",
-    "price": 35,
-    "stock": 10,
-    "brand": "VetCare",
-    "rating": 4.7,
-    "description": "Tratamiento antipulgas para perros adultos.",
-    "image": "antipulgasAdulto.jpg"
-  },
-  {
     "id": 3,
     "name": "Arnés para perro",
     "species": "dog",
@@ -190,5 +178,65 @@
     "rating": 4.6,
     "description": "Tetero especial para alimentación de cachorros.",
     "image": "teterocachorros.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Cama para gato adulto",
+    "species": "cat",
+    "category": "bed",
+    "price": 65,
+    "stock": 10,
+    "brand": "CatHome",
+    "rating": 4.8,
+    "description": "Cama cómoda para gatos adultos.",
+    "image": "camaGato adulto.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Juguete para gato",
+    "species": "cat",
+    "category": "toy",
+    "price": 25,
+    "stock": 14,
+    "brand": "CatFun",
+    "rating": 4.7,
+    "description": "Juguete interactivo para gatos.",
+    "image": "juguete gato.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Comida para gato cachorro",
+    "species": "cat",
+    "category": "food",
+    "price": 40,
+    "stock": 18,
+    "brand": "CatMeal",
+    "rating": 4.6,
+    "description": "Alimento nutritivo para gatitos.",
+    "image": "gatoCachorrocomida.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Comida para gato",
+    "species": "cat",
+    "category": "food",
+    "price": 48,
+    "stock": 20,
+    "brand": "CatMeal",
+    "rating": 4.7,
+    "description": "Comida balanceada para gatos adultos.",
+    "image": "comidaGato.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Rascador grande para gatos",
+    "species": "cat",
+    "category": "toy",
+    "price": 85,
+    "stock": 6,
+    "brand": "CatFun",
+    "rating": 4.9,
+    "description": "Rascador grande y resistente para gatos.",
+    "image": "rascadorGatos.jpg"
   }
 ]
