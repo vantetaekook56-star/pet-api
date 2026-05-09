@@ -189,7 +189,7 @@
     "brand": "CatHome",
     "rating": 4.8,
     "description": "Cama cómoda para gatos adultos.",
-    "image": "camaGato adulto.jpg"
+    "image": "camaGatoadulto.jpg"
   },
   {
     "id": 18,
@@ -201,7 +201,7 @@
     "brand": "CatFun",
     "rating": 4.7,
     "description": "Juguete interactivo para gatos.",
-    "image": "juguete gato.jpg"
+    "image": "juguetegato.jpg"
   },
   {
     "id": 19,
